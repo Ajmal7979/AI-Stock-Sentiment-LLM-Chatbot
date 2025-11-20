@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+feedparser
+beautifulsoup4
+sentence-transformers
+transformers
+torch
+faiss-cpu
+pydantic
